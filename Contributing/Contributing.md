@@ -15,7 +15,7 @@ Pull requests proposing changes to existing settings must include:
 
 ### New Version Support
 
-When a new Minecraft 1.21.x version is released, the process for adding support is as follows:
+When a new Minecraft version is released, the process for adding support is as follows:
 
 1. Copy the directory of the closest existing version
 2. Start a server with the new version and allow it to generate fresh configuration files

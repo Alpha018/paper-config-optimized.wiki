@@ -5,7 +5,7 @@ This guide describes how to apply the optimized configurations to a Minecraft se
 ## Prerequisites
 
 - A running Paper, Spigot, Purpur, or Pufferfish server instance
-- Java 21 or later (required for Minecraft 1.21.x)
+- Java 21 or later for Minecraft 1.21.x; Java 25 for Minecraft 26.x (the version the `itzg/minecraft-server` image used during validation)
 - The server must have been started at least once so that all configuration files are generated
 
 ## Steps

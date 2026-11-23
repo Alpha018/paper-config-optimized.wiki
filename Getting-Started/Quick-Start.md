@@ -53,6 +53,15 @@ https://raw.githubusercontent.com/Alpha018/paper-config-optimized/main/<VERSION>
 
 Any improvement merged to the `main` branch of this repository takes effect on the **next container restart** — no manual file management is required.
 
+The set of files fetched depends on `TYPE`, as verified against the image with Minecraft 26.1.1 to 26.3:
+
+| `TYPE` | Variable | Files fetched |
+|---|---|---|
+| `PAPER` | `PAPER_CONFIG_REPO` | `bukkit.yml`, `spigot.yml`, `paper-global.yml`, `paper-world-defaults.yml` |
+| `PURPUR` | `PURPUR_CONFIG_REPO` | `bukkit.yml`, `spigot.yml`, `purpur.yml` |
+
+`server.properties` and `pufferfish.yml` are not fetched by either mode. With `TYPE: "PURPUR"`, `PAPER_CONFIG_REPO` has no effect and `paper-global.yml` and `paper-world-defaults.yml` are not applied; those two files must be copied manually as described in [[Manual Setup|Manual-Setup]].
+
 ## Reference Commands
 
 ```bash

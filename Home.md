@@ -2,7 +2,7 @@
 
 A community-maintained collection of **performance-tuned configuration files** for Paper, Spigot, Purpur, and Pufferfish Minecraft servers.
 
-The purpose of this project is straightforward: to provide a single, reliable source of optimized server configurations based on community best practices, covering every Minecraft 1.21.x release.
+The purpose of this project is straightforward: to provide a single, reliable source of optimized server configurations based on community best practices, covering every Minecraft 1.21.x release and the 26.x releases published by Paper.
 
 ## About This Project
 
